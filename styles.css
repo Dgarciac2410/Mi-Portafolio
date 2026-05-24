@@ -1,0 +1,60 @@
+body{
+  .intro {
+      margin-bottom: 40px;
+      padding: 20px;
+      background-color: #f0f0f0;
+      text-align: center;
+    }
+    
+  h1 {font-family: "Lato", sans-serif;
+  font-size: 40px;
+  text-align: center;
+  font-weight: 900;
+  color: #3B429F;
+  }
+  h2 {font-family: "Lato", sans-serif;
+  font-size: 32px;
+  text-align: center;
+  font-weight: 700;
+  color: #AA7DCE;
+  }
+  p {font-family: "Lato", sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  text-align: center;
+  color: #000000;
+  }
+  .contenido {
+  padding: 20px;
+  p {font-family: "Lato", sans-serif;
+  font-size: 16px;
+  font-weight: 300;
+  color: #000000;
+  text-align: justify;
+  header { text-align: center;}
+  h1 {font-family: "Lato", sans-serif;
+  font-size: 40px;
+  font-weight: 900;
+  color: #3B429F;
+  }
+  h2 {font-family: "Lato", sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  color: #3B429F;
+  }
+  h3 {font-family: "Lato", sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  color: #AA7DCE;  
+  }
+  h4 {font-family: "Lato", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  color: #A8577E;  
+  }
+  h5 {font-family: "Lato", sans-serif;
+  font-size: 14px;
+  font-weight: 300;
+  color: #000000;
+  }
+}

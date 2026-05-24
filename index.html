@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daniel Alejandro García Cárdenas – Diseñador Gráfico</title>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <style>
+    /* ══ Variables de color ══ */
+    :root {
+      --fondo:       #181819;
+      --primario:    #4E5BFF;
+      --secundario:  #FF6640;
+      --terciario:   #00457D;
+      --cuaternario: #DF5BF9;
+      --texto:       #FAF4FF;
+    }
+
+    /* ══ Reset básico ══ */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--fondo);
+      color: var(--texto);
+      font-family: 'Lato', sans-serif;
+      font-size: 16px;
+      font-weight: 400;
+      line-height: 1.5;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: var(--cuaternario);
+      text-decoration: underline;
+    }
+
+    /* ══════════════════════════════════════
+       MOBILE FIRST — base (< 600 px)
+    ══════════════════════════════════════ */
+
+    .page {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 30px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 25px;
+    }
+
+    /* ── Encabezado ── */
+    .site-header {
+  display: flex;
+  align-items: center;
+  height: 38px;
+  width: 100%;
+}
+
+    /* Íconos de vista — solo mobile */
+    .nav-icons {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+    .nav-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 32px;
+      height: 32px;
+      flex-shrink: 0;
+    }
+
+    .nav-icon--grid {
+      border: 3px solid var(--cuaternario);
+      width: 24px;
+      height: 26.67px;
+    }
+
+    .nav-icon--menu {
+      border: 2.5px solid var(--cuaternario);
+      width: 28.5px;
+      height: 19px;
+    }
+
+    /* Navegación horizontal — oculta en mobile */
+    .site-nav {
+      display: none;
+    }
+
+    /* ── Héroe ── */
+    .hero {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+      padding: 10px 0;
+      text-align: center;
+    }
+
+    .hero__avatar {
+      width: 236px;
+      height: 234px;
+      border-radius: 9999px;
+      object-fit: cover;
+    }
+
+    .hero__name {
+      color: var(--primario);
+      font-size: 36px;
+      font-weight: 900;
+      max-width: 311px;
+    }
+
+    .hero__role {
+      color: var(--secundario);
+      font-size: 32px;
+      font-weight: 700;
+    }
+
+    .hero__welcome {
+      font-size: 16px;
+    }
+
+    /* ── Títulos de sección ── */
+    .section__title {
+      color: var(--primario);
+      font-size: 32px;
+      font-weight: 700;
+      text-align: center;
+      padding: 10px 0;
+    }
+
+    /* ── Sobre mí ── */
+    .about {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      padding: 10px;
+    }
+
+    .about p {
+      font-size: 16px;
+    }
+
+    /* ── Proyectos ── */
+    .projects {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .projects__category {
+      color: var(--cuaternario);
+      font-size: 24px;
+      font-weight: 700;
+      text-align: center;
+    }
+
+    .projects__grid {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 25px;
+    }
+
+    /* ── Tarjeta de proyecto ── */
+    .card {
+      background: var(--terciario);
+      border-radius: 6px;
+      box-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+      padding: 8px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      width: 100%;
+      max-width: 326px;
+    }
+
+    .card__image {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+      border-radius: 12px;
+    }
+
+    .card__body {
+      padding: 0 8px;
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+    }
+
+    .card__title {
+      color: var(--secundario);
+      font-size: 24px;
+      font-weight: 700;
+    }
+
+    .card__desc {
+      color: var(--texto);
+      font-size: 15px;
+    }
+
+    /* ── Habilidades ── */
+    .skills {
+      padding: 10px;
+    }
+
+    .skills__list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin-top: 12px;
+    }
+
+    .skill__name {
+      color: var(--secundario);
+      font-size: 24px;
+      font-weight: 700;
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .skill__desc {
+      font-size: 16px;
+    }
+
+    /* ── Contacto ── */
+    .contact {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .contact address {
+      font-style: normal;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .contact__label {
+      color: var(--secundario);
+      font-size: 24px;
+      font-weight: 700;
+      display: block;
+      margin-top: 16px;
+    }
+
+    .contact__label:first-child {
+      margin-top: 0;
+    }
+
+    .contact__value {
+      color: var(--cuaternario);
+      font-size: 24px;
+      font-weight: 700;
+      text-decoration: underline;
+      display: block;
+    }
+
+
+    /* ══════════════════════════════════════
+       TABLET — min-width: 600px
+    ══════════════════════════════════════ */
+    @media (min-width: 600px) {
+      .site-header .nav-icons { display: none; }
+      .page {
+        gap: 40px;
+        padding: 30px;
+      }
+
+      .site-nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+        padding: 10px 20px;
+        gap: 40px;
+      }
+
+      .site-nav a {
+        flex: 1;
+        text-align: center;
+        color: var(--cuaternario);
+        font-size: 24px;
+        font-weight: 700;
+        text-decoration: none;
+      }
+
+      .site-nav a:hover { text-decoration: underline; }
+
+      /* Héroe */
+      .hero__avatar {
+        width: 304px;
+        height: 302px;
+      }
+
+      .hero__name {
+        font-size: 40px;
+        max-width: 100%;
+      }
+
+      .hero__role  { font-size: 36px; }
+      .hero__welcome { font-size: 20px; }
+
+      /* Sobre mí */
+      .about p { font-size: 20px; }
+
+      /* Grid proyectos: 2 columnas */
+      .projects__grid {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+
+      .card {
+        flex: 0 0 calc(50% - 13px);
+        max-width: 326px;
+      }
+
+      .skill__desc { font-size: 20px; }
+    }
+
+
+    /* ══════════════════════════════════════
+       DESKTOP — min-width: 1024px
+    ══════════════════════════════════════ */
+    @media (min-width: 1024px) {
+    .site-header .nav-icons { display: none; }
+      .page {
+        gap: 35px;
+        padding: 20px;
+      }
+
+      /* Nav: espacio entre enlaces como en el diseño de escritorio */
+      .site-nav {
+        justify-content: space-between;
+        padding: 20px;
+        gap: 0;
+      }
+
+      /* Héroe: layout horizontal (avatar izquierda, textos derecha) */
+      .hero {
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        gap: 50px;
+        padding: 10px 50px;
+        text-align: center;
+      }
+
+      .hero__avatar {
+        width: 353px;
+        height: 350px;
+        flex-shrink: 0;
+      }
+
+      .hero__info {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+      }
+
+      .hero__name {
+        font-size: 40px;
+        max-width: 311px;
+      }
+
+      .hero__role    { font-size: 36px; }
+      .hero__welcome { font-size: 20px; }
+
+      /* Sobre mí */
+      .about {
+        padding: 10px;
+        gap: 20px;
+      }
+
+      .about .section__title { font-size: 36px; }
+      .about p { font-size: 20px; }
+
+      /* Proyectos: título más grande */
+      .projects .section__title { font-size: 36px; }
+
+      /* Grid proyectos: 3 columnas en escritorio */
+      .projects__grid {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 25px;
+      }
+
+      .card {
+        flex: 0 0 326px;
+        max-width: 326px;
+      }
+
+      /* Habilidades */
+      .skills .section__title { font-size: 32px; }
+      .skill__desc { font-size: 16px; }
+    }
+    
+  </style>
+</head>
+
+<body>
+  <div class="page">
+
+    <!-- ══ ENCABEZADO ══ -->
+    <header role="banner">
+
+      <!-- Navegación: tablet y desktop -->
+      <nav class="site-nav" aria-label="Navegación principal">
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <!-- Íconos: solo mobile -->
+      <div class="site-header">
+      <div class="nav-icons">
+    <span class="nav-icon" aria-label="Inicio">
+      <i class="fa-solid fa-house"></i>
+    </span>
+    <span class="nav-icon" aria-label="Menú">
+      <i class="fa-solid fa-bars"></i>
+    </span>
+  </div>
+</div>
+</header>
+
+    <!-- ══ HÉROE ══ -->
+    <section class="hero" aria-labelledby="hero-name">
+      <img
+        class="hero__avatar"
+        src="https://uploads.onecompiler.io/44g5g7guz/44g5g8gh8/IMG_20250624_220817.webp"
+        alt="Foto de perfil de Daniel Alejandro García Cárdenas"
+      />
+      <div class="hero__info">
+        <h1 class="hero__name" id="hero-name">Daniel Alejandro García Cárdenas</h1>
+        <p class="hero__role">Diseñador Gráfico</p>
+        <p class="hero__welcome">Bienvenido a mi portafolio profesional</p>
+      </div>
+    </section>
+
+    <!-- ══ SOBRE MÍ ══ -->
+    <section class="about" id="sobre-mi" aria-labelledby="about-title">
+      <h2 class="section__title" id="about-title">Sobre mí</h2>
+      <p>
+        Tengo 25 años y actualmente estudio diseño gráfico en la Fundación Universitaria del
+        Areandina, Sede Valledupar. Me encanta la fotografía, el cine, la animación y el diseño web.
+      </p>
+    </section>
+
+    <!-- ══ PROYECTOS ══ -->
+    <section class="projects" id="proyectos" aria-labelledby="projects-title">
+      <h2 class="section__title" id="projects-title">Proyectos</h2>
+
+      <!-- Edición Digital -->
+      <h3 class="projects__category">Edición Digital</h3>
+      <div class="projects__grid" role="list">
+
+        <article class="card" role="listitem">
+          <img class="card__image" src="https://uploads.onecompiler.io/44g5g7guz/44g5g8gh8/Afiche%20Lebron%20James-01.webp" alt="Afiche LeBron James" />
+          <div class="card__body">
+            <h4 class="card__title">Afiche Lebron James</h4>
+            <p class="card__desc">Serie de diseños hechos para el parcial de Composición Gráfica.</p>
+          </div>
+        </article>
+
+        <article class="card" role="listitem">
+          <img class="card__image" src="https://uploads.onecompiler.io/44g5g7guz/44g5g8gh8/Portada%20de%20Revista%20Dream%20Team%20New.webp" alt="Revista Dream Team 92'" />
+          <div class="card__body">
+            <h4 class="card__title">Revista Dream Team 92'</h4>
+            <p class="card__desc">Serie de diseños hechos para el parcial de Composición Gráfica.</p>
+          </div>
+        </article>
+
+        <article class="card" role="listitem">
+          <img class="card__image" src="https://uploads.onecompiler.io/44g5g7guz/44g5g8gh8/P%C3%B3ster%20Concierto%20BTS_1.webp" alt="Póster Concierto BTS" />
+          <div class="card__body">
+            <h4 class="card__title">Póster Concierto BTS</h4>
+            <p class="card__desc">Diseño realizado como actividad en Composición Gráfica.</p>
+          </div>
+        </article>
+
+        <article class="card" role="listitem">
+          <img class="card__image" src="https://uploads.onecompiler.io/44g5g7guz/44g5g8gh8/Noticia%202.webp" alt="Anuncio Microsoft 365" />
+          <div class="card__body">
+            <h4 class="card__title">Anuncio Microsoft 365</h4>
+            <p class="card__desc">Diseño publicitario hecho para revista estudiantil en Edición Digital.</p>
+          </div>
+        </article>
+
+        <article class="card" role="listitem">
+          <img class="card__image" src="https://uploads.onecompiler.io/44g5g7guz/44g5g8gh8/Noticia%206.webp" alt="Anuncio Creative Cloud" />
+          <div class="card__body">
+            <h4 class="card__title">Anuncio Creative Cloud</h4>
+            <p class="card__desc">Diseño publicitario hecho para revista estudiantil en Edición Digital.</p>
+          </div>
+        </article>
+
+        <article class="card" role="listitem">
+          <img class="card__image" src="https://uploads.onecompiler.io/44g5g7guz/44g5g8gh8/Noticia%203.webp" alt="Concurso de cuento escrito" />
+          <div class="card__body">
+            <h4 class="card__title">Concurso de cuento escrito</h4>
+            <p class="card__desc">Diseño publicitario hecho para revista estudiantil en Edición Digital.</p>
+          </div>
+        </article>
+      </div>
+
+      <!-- Fotografía -->
+      <h3 class="projects__category">Fotografía</h3>
+      <div class="projects__grid" role="list">
+
+        <article class="card" role="listitem">
+          <img class="card__image" src="https://uploads.onecompiler.io/44g5g7guz/44g5g8gh8/IMG20251109151230~2.webp" alt="Achira amarilla con rocío" />
+          <div class="card__body">
+            <h4 class="card__title">Achira amarilla con rocío</h4>
+            <p class="card__desc">Foto tomada para el fotolibro impreso: "Simetría Natural".</p>
+          </div>
+        </article>
+
+        <article class="card" role="listitem">
+          <img class="card__image" src="https://uploads.onecompiler.io/44g5g7guz/44g5g8gh8/IMG20251002105531.webp" alt="Centro del Crotón" />
+          <div class="card__body">
+            <h4 class="card__title">Centro del Crotón</h4>
+            <p class="card__desc">Foto tomada para el fotolibro impreso: "Simetría Natural".</p>
+          </div>
+        </article>
+
+        <article class="card" role="listitem">
+          <img class="card__image" src="https://uploads.onecompiler.io/44g5g7guz/44g5g8gh8/IMG20251015114020~4.webp" alt="Sol entre vegetación" />
+          <div class="card__body">
+            <h4 class="card__title">Sol entre vegetación</h4>
+            <p class="card__desc">Foto tomada para el fotolibro impreso: "Simetría Natural".</p>
+          </div>
+        </article>
+
+        <article class="card" role="listitem">
+          <img class="card__image" src="https://uploads.onecompiler.io/44g5g7guz/44g5g8gh8/IMG20251030105226~2.webp" alt="Flores de mayo al sol" />
+          <div class="card__body">
+            <h4 class="card__title">Flores de mayo al sol</h4>
+            <p class="card__desc">Foto tomada para el fotolibro impreso: "Simetría Natural".</p>
+          </div>
+        </article>
+
+        <article class="card" role="listitem">
+          <img class="card__image" src="https://uploads.onecompiler.io/44g5g7guz/44g5g8gh8/IMG20251109151050~2.webp" alt="Hoja con rocío" />
+          <div class="card__body">
+            <h4 class="card__title">Hoja con rocío</h4>
+            <p class="card__desc">Foto tomada para el fotolibro impreso: "Simetría Natural".</p>
+          </div>
+        </article>
+
+        <article class="card" role="listitem">
+          <img class="card__image" src="https://uploads.onecompiler.io/44g5g7guz/44g5g8gh8/IMG20250214064822~2.webp" alt="Parque Algarrobillos" />
+          <div class="card__body">
+            <h4 class="card__title">Parque Algarrobillos</h4>
+            <p class="card__desc">Foto tomada para el proyecto fotográfico: "Un día con Daniel".</p>
+          </div>
+        </article>
+
+        <article class="card" role="listitem">
+          <img class="card__image" src="https://uploads.onecompiler.io/44g5g7guz/44g5g8gh8/IMG20250820073937.webp" alt="Chica futbolista" />
+          <div class="card__body">
+            <h4 class="card__title">Chica futbolista</h4>
+            <p class="card__desc">Foto tomada para parcial en Foto-diseño.</p>
+          </div>
+        </article>
+
+        <article class="card" role="listitem">
+          <img class="card__image" src="https://uploads.onecompiler.io/44g5g7guz/44g5g8gh8/_MG_4576-1.webp" alt="Tres Metros Sobre el Cielo" />
+          <div class="card__body">
+            <h4 class="card__title">Tres Metros Sobre el Cielo</h4>
+            <p class="card__desc">Foto tomada para parcial de fotografía.</p>
+          </div>
+        </article>
+      </div>
+
+      <!-- Vectoriales -->
+      <h3 class="projects__category">Vectoriales</h3>
+      <div class="projects__grid" role="list">
+
+        <article class="card" role="listitem">
+          <img class="card__image" src="https://uploads.onecompiler.io/44g5g7guz/44g5g8gh8/Logo%20Secret%20Video%20Zone_1.png" alt="Logo Secret Video Zone" />
+          <div class="card__body">
+            <h4 class="card__title">Logo Secret Video Zone</h4>
+            <p class="card__desc">Creado para canal en YouTube.</p>
+          </div>
+        </article>
+
+        <article class="card" role="listitem">
+          <img class="card__image" src="https://uploads.onecompiler.io/44g5g7guz/44g5g8gh8/Construcci%C3%B3n%20Tipogr%C3%A1fica.png" alt="Alfabeto Juguetes Toy Story" />
+          <div class="card__body">
+            <h4 class="card__title">Alfabeto Juguetes Toy Story</h4>
+            <p class="card__desc">Diseñado para parcial de Tipografía.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ══ HABILIDADES ══ -->
+    <section class="skills" id="habilidades" aria-labelledby="skills-title">
+      <h2 class="section__title" id="skills-title">Habilidades</h2>
+      <ul class="skills__list">
+
+        <li>
+          <strong class="skill__name">Diseño gráfico</strong>
+          <p class="skill__desc">Cuento con habilidades orientadas a la comunicación visual, al desarrollo de piezas digitales y la organización de elementos gráficos para transmitir mensajes claros y efectivos.</p>
+        </li>
+        <li>
+          <strong class="skill__name">Fotografía</strong>
+          <p class="skill__desc">En esta área me he caracterizado más por la fotografía de paisaje y los plano detalles, dejando excelentes resultados según los observadores.</p>
+        </li>
+        <li>
+          <strong class="skill__name">Adobe Illustrator</strong>
+          <p class="skill__desc">La ilustración me ha permitido mejorar logotipos y crear diseños prácticos e innovadores.</p>
+        </li>
+        <li>
+          <strong class="skill__name">Adobe Photoshop</strong>
+          <p class="skill__desc">Mi fuerte es la edición fotográfica, ya que me ha ayudado muchísimo a mejorar la calidad y el color de mis fotos.</p>
+        </li>
+        <li>
+          <strong class="skill__name">Adobe Premiere</strong>
+          <p class="skill__desc">Me ha ayudado a editar más fácil y rápido los videos que grabo.</p>
+        </li>
+        <li>
+          <strong class="skill__name">Figma</strong>
+          <p class="skill__desc">Una herramienta que he empezado a usar y que me ha parecido una alternativa interesante para las presentaciones y las páginas web.</p>
+        </li>
+        <li>
+          <strong class="skill__name">Blender</strong>
+          <p class="skill__desc">Un software que me ha parecido muy útil y sencillo de usar a la hora de modelar personajes y objetos tridimensionales.</p>
+        </li>
+        <li>
+          <strong class="skill__name">Canva</strong>
+          <p class="skill__desc">La uso mucho en presentaciones, pósters y publicaciones para redes sociales. Ahorra mucho tiempo innecesario de composición y diagramación digital.</p>
+        </li>
+        <li>
+          <strong class="skill__name">HTML</strong>
+          <p class="skill__desc">He adquirido conocimientos básicos sobre el lenguaje HTML y CSS para crear sitios web.</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ══ CONTACTO ══ -->
+    <section class="contact" id="contacto" aria-labelledby="contact-title">
+      <h2 class="section__title" id="contact-title">Contacto</h2>
+      <address>
+        <span class="contact__label">Correo:</span>
+        <a class="contact__value" href="mailto:daalgarca24@gmail.com">daalgarca24@gmail.com</a>
+
+        <span class="contact__label">Instagram:</span>
+        <a class="contact__value" href="https://instagram.com/garciadaniel2410" target="_blank" rel="noopener">garciadaniel2410</a>
+
+        <span class="contact__label">Facebook:</span>
+        <a class="contact__value" href="https://facebook.com/danielalejandro.garciacardenas" target="_blank" rel="noopener">danielalejandro.garciacardenas</a>
+      </address>
+    </section>
+
+  </div><!-- /.page -->
+</body>
+</html>
